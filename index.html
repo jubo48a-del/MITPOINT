@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="bn" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>মদিনা এভিয়েশন এন্ড আইটি পয়েন্ট</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@100..800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #F8FAFC;
+            --bg-secondary: #FFFFFF;
+            --accent-primary: #059669;
+            --text-primary: #064E3B;
+            --glass-bg: rgba(255, 255, 255, 0.7);
+            --glass-border: rgba(5, 150, 105, 0.2);
+            --glow-color: rgba(16, 185, 129, 0.4);
+        }
+
+        .dark {
+            --bg-primary: #05060A;
+            --bg-secondary: #0A0C12;
+            --accent-primary: #10B981;
+            --text-primary: #FFFFFF;
+            --glass-bg: rgba(16, 185, 129, 0.02);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --glow-color: rgba(255, 255, 255, 0.4);
+        }
+
+        body {
+            font-family: 'Anek Bangla', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-primary);
+            transition: background-color 0.8s cubic-bezier(0.4, 0, 0.2, 1), color 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            overflow-x: hidden;
+        }
+
+        /* Ultra-Premium Text Glow */
+        .glow-text {
+            text-shadow: 0 0 12px var(--glow-color);
+        }
+
+        .heading-glow {
+            text-shadow: 0 0 20px var(--glow-color), 0 0 40px rgba(16, 185, 129, 0.2);
+        }
+
+        /* Glassmorphism Classes */
+        .glass-premium {
+            backdrop-filter: blur(20px) saturate(180%);
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* Animations */
+        @keyframes blurToClear {
+            from { filter: blur(20px); opacity: 0; transform: translateY(20px); }
+            to { filter: blur(0); opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes breatheGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.1); }
+            50% { box-shadow: 0 0 40px rgba(16, 185, 129, 0.3); }
+        }
+
+        .animate-blur-clear {
+            animation: blurToClear 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .breathe-glow {
+            animation: breatheGlow 4s ease-in-out infinite;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--bg-primary);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: var(--accent-primary);
+            border-radius: 10px;
+        }
+
+        /* Transitions for theme switching */
+        * {
+            transition: background-color 0.5s ease, border-color 0.5s ease, box-shadow 0.5s ease, color 0.3s ease;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@heroicons/react/": "https://esm.sh/@heroicons/react@^2.2.0/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.475.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
